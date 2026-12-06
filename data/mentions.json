@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05 14:31:03",
+  "updated_at": "2026-12-06 14:30:54",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -64,14 +64,22 @@
             "招商"
           ],
           "latest": {
-            "at": 1796018538000,
-            "post_id": 419200189,
+            "at": 1796518066000,
+            "post_id": 419993749,
             "raw_name": "招行",
-            "quote": "那段时间建行的走势强于招行",
+            "quote": "这收益还不如单吊一个招行",
             "qty": "876000股",
             "qty_locked": true
           },
           "history": [
+            {
+              "at": 1796018538000,
+              "post_id": 419200189,
+              "raw_name": "招行",
+              "quote": "那段时间建行的走势强于招行",
+              "qty": "876000股",
+              "qty_locked": true
+            },
             {
               "at": 1796017586000,
               "post_id": 419196921,
@@ -87,18 +95,10 @@
               "quote": "招行3季度同业存放利率1.42%",
               "qty": "876000股",
               "qty_locked": true
-            },
-            {
-              "at": 1795759000000,
-              "post_id": 418918697,
-              "raw_name": "招行",
-              "quote": "招行需要一个月阴线，都在预期中。",
-              "qty": "876000股",
-              "qty_locked": true
             }
           ],
           "first_at": 1785578374000,
-          "mention_count": 170
+          "mention_count": 171
         },
         "宁波银行": {
           "normalized": true,
@@ -291,9 +291,25 @@
           "history": [],
           "first_at": 1796278468000,
           "mention_count": 1
+        },
+        "恒大": {
+          "normalized": false,
+          "aliases_seen": [
+            "恒大"
+          ],
+          "latest": {
+            "at": 1796527025000,
+            "post_id": 420000737,
+            "raw_name": "恒大",
+            "quote": "会不会其他人都不愿意趟恒大的浑水，只有他自甘堕落或者没看出恒大有问题？",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1796527025000,
+          "mention_count": 1
         }
       },
-      "processed_max_id": 419949457
+      "processed_max_id": 420003526
     },
     "6515752937": {
       "name": "紫金陈",
