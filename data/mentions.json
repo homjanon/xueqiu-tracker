@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06 14:30:54",
+  "updated_at": "2026-12-07 14:30:51",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -309,7 +309,7 @@
           "mention_count": 1
         }
       },
-      "processed_max_id": 420003526
+      "processed_max_id": 420089154
     },
     "6515752937": {
       "name": "紫金陈",
