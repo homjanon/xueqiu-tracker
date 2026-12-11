@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10 14:31:27",
+  "updated_at": "2026-12-11 14:31:01",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -179,9 +179,41 @@
           ],
           "first_at": 1791816060000,
           "mention_count": 13
+        },
+        "英伟达": {
+          "normalized": false,
+          "aliases_seen": [
+            "英伟达"
+          ],
+          "latest": {
+            "at": 1796941296000,
+            "post_id": 420631328,
+            "raw_name": "英伟达",
+            "quote": "黄出事前英伟达已经跌了不少了，说明下跌的起点并不是黄出事，而是基本面隐忧推动的。",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1796941296000,
+          "mention_count": 1
+        },
+        "兴业银行": {
+          "normalized": true,
+          "aliases_seen": [
+            "兴业银行"
+          ],
+          "latest": {
+            "at": 1796965449000,
+            "post_id": 420692743,
+            "raw_name": "兴业银行",
+            "quote": "我说的是可以考虑进，我没说一定会进，看兴业银行的股价有没有投机的可能",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1796965449000,
+          "mention_count": 1
         }
       },
-      "processed_max_id": 420538064
+      "processed_max_id": 420692917
     },
     "6515752937": {
       "name": "紫金陈",
