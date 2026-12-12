@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11 14:31:01",
+  "updated_at": "2026-12-12 14:31:05",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -211,9 +211,57 @@
           "history": [],
           "first_at": 1796965449000,
           "mention_count": 1
+        },
+        "银行指数": {
+          "normalized": false,
+          "aliases_seen": [
+            "银行指数"
+          ],
+          "latest": {
+            "at": 1797036361000,
+            "post_id": 420788098,
+            "raw_name": "银行指数",
+            "quote": "目前每月定投银行指数500，中证A50 1000，白酒指数 1000.",
+            "qty": "500"
+          },
+          "history": [],
+          "first_at": 1797036361000,
+          "mention_count": 1
+        },
+        "中证A50": {
+          "normalized": false,
+          "aliases_seen": [
+            "中证A50"
+          ],
+          "latest": {
+            "at": 1797036361000,
+            "post_id": 420788098,
+            "raw_name": "中证A50",
+            "quote": "目前每月定投银行指数500，中证A50 1000，白酒指数 1000.",
+            "qty": "1000"
+          },
+          "history": [],
+          "first_at": 1797036361000,
+          "mention_count": 1
+        },
+        "白酒指数": {
+          "normalized": false,
+          "aliases_seen": [
+            "白酒指数"
+          ],
+          "latest": {
+            "at": 1797036361000,
+            "post_id": 420788098,
+            "raw_name": "白酒指数",
+            "quote": "目前每月定投银行指数500，中证A50 1000，白酒指数 1000.",
+            "qty": "1000"
+          },
+          "history": [],
+          "first_at": 1797036361000,
+          "mention_count": 1
         }
       },
-      "processed_max_id": 420692917
+      "processed_max_id": 420802580
     },
     "6515752937": {
       "name": "紫金陈",
