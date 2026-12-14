@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13 14:30:58",
+  "updated_at": "2026-12-14 21:10:24",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
       "account": {
         "position": "满融",
-        "position_at": 1796018538000,
-        "position_quote": "我满融，你自己算算满融是什么情况。我的主账户在18年之后相当长时间融资在兴业银行和建行（2021年之后），那段时间建行的走势强于招行。主账户几乎不操作。",
+        "position_at": 1797170077000,
+        "position_quote": "过了8.5我也不敢满融，默认券商对于普通用户的融资上限就是5000万。",
         "position_quoted": false,
         "pnl": "成本34.46",
         "pnl_at": 1795589279000,
@@ -261,7 +261,7 @@
           "mention_count": 1
         }
       },
-      "processed_max_id": 420827638
+      "processed_max_id": 420974131
     },
     "6515752937": {
       "name": "紫金陈",
