@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15 14:30:50",
+  "updated_at": "2026-12-16 14:30:55",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -186,13 +186,20 @@
             "英伟达"
           ],
           "latest": {
-            "at": 1797284043000,
-            "post_id": 421012503,
+            "at": 1797372803000,
+            "post_id": 421158612,
             "raw_name": "英伟达",
-            "quote": "$英伟达(NVDA)$ 恭喜，又新低了",
+            "quote": "$英伟达(NVDA)$ 再创新低",
             "qty": ""
           },
           "history": [
+            {
+              "at": 1797284043000,
+              "post_id": 421012503,
+              "raw_name": "英伟达",
+              "quote": "$英伟达(NVDA)$ 恭喜，又新低了",
+              "qty": ""
+            },
             {
               "at": 1796941296000,
               "post_id": 420631328,
@@ -202,7 +209,7 @@
             }
           ],
           "first_at": 1796941296000,
-          "mention_count": 2
+          "mention_count": 3
         },
         "兴业银行": {
           "normalized": true,
@@ -269,7 +276,7 @@
           "mention_count": 1
         }
       },
-      "processed_max_id": 421070978
+      "processed_max_id": 421161234
     },
     "6515752937": {
       "name": "紫金陈",
