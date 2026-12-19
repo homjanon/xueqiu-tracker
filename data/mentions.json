@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17 14:30:56",
+  "updated_at": "2026-12-19 14:31:07",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
       "account": {
-        "position": "满融",
-        "position_at": 1797170077000,
-        "position_quote": "过了8.5我也不敢满融，默认券商对于普通用户的融资上限就是5000万。",
+        "position": "持股但不控股",
+        "position_at": 1797647044000,
+        "position_quote": "最多算小资产阶级，因为我持股但不控股，没有决策权只有分红权",
         "position_quoted": false,
         "pnl": "成本34.46",
         "pnl_at": 1795589279000,
@@ -274,9 +274,57 @@
           "history": [],
           "first_at": 1797036361000,
           "mention_count": 1
+        },
+        "江淮汽车": {
+          "normalized": false,
+          "aliases_seen": [
+            "江淮汽车"
+          ],
+          "latest": {
+            "at": 1797646239000,
+            "post_id": 421593517,
+            "raw_name": "江淮汽车",
+            "quote": "华为没有造车，拉黑江淮汽车和赛力斯即可",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1797646239000,
+          "mention_count": 1
+        },
+        "赛力斯": {
+          "normalized": false,
+          "aliases_seen": [
+            "赛力斯"
+          ],
+          "latest": {
+            "at": 1797646239000,
+            "post_id": 421593517,
+            "raw_name": "赛力斯",
+            "quote": "华为没有造车，拉黑江淮汽车和赛力斯即可",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1797646239000,
+          "mention_count": 1
+        },
+        "比亚迪": {
+          "normalized": false,
+          "aliases_seen": [
+            "比亚迪"
+          ],
+          "latest": {
+            "at": 1797646972000,
+            "post_id": 421594362,
+            "raw_name": "比亚迪",
+            "quote": "电车我只买比亚迪",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1797646972000,
+          "mention_count": 1
         }
       },
-      "processed_max_id": 421322794
+      "processed_max_id": 421594445
     },
     "6515752937": {
       "name": "紫金陈",
