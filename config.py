@@ -1,9 +1,9 @@
 """配置：从环境变量读取，缺失时用默认值。
 模型调用按优先级走三级后端（均为原生多模态，图文通吃）：
-  1) 商汤日日新 SenseNova deepseek-flash（= DeepSeek V4.1 Flash，SENSENOVA_API_KEY；2026-09-24 起首选：
-     国内场景直连快、公测免费无配额压力，reasoning_effort=low 实测 2-3s 且 content 稳定非空。
-     ⚠️ 2026-11-16 由 deepseek-v4-flash 升级为 deepseek-flash：商汤公告 DeepSeek V4 Flash
-     于 2026-11-24 下线，要求在此前把 Model ID 换成 deepseek-flash）
+  1) 商汤日日新 SenseNova sensenova-6.9-flash（SENSENOVA_API_KEY；2026-12-23 起首选，
+     由同平台 deepseek-flash 换为商汤自家 flash 模型；国内直连快，reasoning_effort=low
+     实测 ~2.6s 返回、content 稳定非空。⚠️ 模型 ID 全小写 sensenova-6.9-flash，
+     拼错不会报错、只会静默跑旧模型——改完看 data/latest.json 的 llm_backend 核对）
   2) Agnes AI agnes-3.0-flash（AGNES_API_KEY，免费多模态，次选；2026-11-25 由 agnes-2.5-flash
      升级——官方公告 2.5 于 2026-11-30 下线。3.0 为推理模型，extra 固定关思考
      enable_thinking=false，防思考挤占可见输出、拖长耗时）
@@ -31,17 +31,15 @@ USER_HINTS = {
 
 BACKENDS = [
     {
-        # ① 首选：商汤日日新 SenseNova deepseek-flash（= DeepSeek V4.1 Flash；2026-09-24 由 ③ 上移。
-        #   动因：国内股市场景，商汤国内直连快、公测免费无配额压力；
-        #   reasoning_effort=low 轻思考实测 12s→2.6s 且 content 稳定非空（参考 qiugecaozuo 用法）；
-        #   max_tokens 需给足，否则思考链抢占预算致 content 截断/为空）
-        #   ⚠️ 2026-11-16：Model ID 由 deepseek-v4-flash 换为 deepseek-flash（V4 Flash 2026-11-24 下线）。
-        #     注意 ID 是 `deepseek-flash`（不带版本号），不是 `deepseek-v4.1-flash`；
-        #     商汤模型表里新旧两个 ID 曾并列，填旧 ID 不报错、只会静默继续跑旧模型。
-        "name": "sensenova-deepseek-flash",
+        # ① 首选：商汤日日新 SenseNova sensenova-6.9-flash（2026-12-23 由同平台 deepseek-flash 换过来。
+        #   动因：与 deepseek-flash 同为商汤 flash 档、直连速度相当（实测 2.6s），换用商汤自家新 flash。
+        #   reasoning_effort=low 传参实测兼容（HTTP 200，content 稳定非空），max_tokens 给足 8000。
+        #   ⚠️ 模型 ID 全小写 `sensenova-6.9-flash`；商汤填错 ID 不报错、只会静默跑旧模型，
+        #     改完务必看 data/latest.json 的 llm_backend 核对实际生效模型）
+        "name": "sensenova-6.9-flash",
         "base_url": os.getenv("SENSENOVA_BASE_URL", "https://token.sensenova.cn/v1"),
         "api_key": os.getenv("SENSENOVA_API_KEY", ""),
-        "model": os.getenv("SENSENOVA_MODEL", "deepseek-flash"),
+        "model": os.getenv("SENSENOVA_MODEL", "sensenova-6.9-flash"),
         "timeout": int(os.getenv("SENSENOVA_TIMEOUT", "30")),
         "max_tokens": 8000,
         "extra": {"reasoning_effort": "low"},
