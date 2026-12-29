@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28 14:31:08",
+  "updated_at": "2026-12-29 14:31:37",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -369,9 +369,25 @@
           "history": [],
           "first_at": 1798341869000,
           "mention_count": 1
+        },
+        "万科": {
+          "normalized": false,
+          "aliases_seen": [
+            "万科"
+          ],
+          "latest": {
+            "at": 1798517964000,
+            "post_id": 422667306,
+            "raw_name": "万科",
+            "quote": "？？我没万科",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1798517964000,
+          "mention_count": 1
         }
       },
-      "processed_max_id": 422502684
+      "processed_max_id": 422681455
     },
     "6515752937": {
       "name": "紫金陈",
