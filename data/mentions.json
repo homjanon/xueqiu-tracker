@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30 14:31:25",
+  "updated_at": "2026-12-31 14:31:21",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -64,14 +64,22 @@
             "招商"
           ],
           "latest": {
-            "at": 1798604367000,
-            "post_id": 422816722,
+            "at": 1798692107000,
+            "post_id": 422981721,
             "raw_name": "招商银行",
-            "quote": "$招商银行(SH600036)$",
+            "quote": "$招商银行(03968)$ 这算豹子顶",
             "qty": "876000股",
             "qty_locked": true
           },
           "history": [
+            {
+              "at": 1798604367000,
+              "post_id": 422816722,
+              "raw_name": "招商银行",
+              "quote": "$招商银行(SH600036)$",
+              "qty": "876000股",
+              "qty_locked": true
+            },
             {
               "at": 1798413500000,
               "post_id": 422476762,
@@ -87,18 +95,10 @@
               "quote": "等招行上100了可以考虑。",
               "qty": "876000股",
               "qty_locked": true
-            },
-            {
-              "at": 1798006704000,
-              "post_id": 422015326,
-              "raw_name": "招商银行",
-              "quote": "早上提了一句$招商银行(SH600036)$ $中国平安(SH601318)$ 你们就这么涨，搞得我跟老鼠仓似的",
-              "qty": "876000股",
-              "qty_locked": true
             }
           ],
           "first_at": 1785578374000,
-          "mention_count": 180
+          "mention_count": 181
         },
         "宁波银行": {
           "normalized": true,
@@ -387,7 +387,7 @@
           "mention_count": 1
         }
       },
-      "processed_max_id": 422818450
+      "processed_max_id": 422996720
     },
     "6515752937": {
       "name": "紫金陈",
