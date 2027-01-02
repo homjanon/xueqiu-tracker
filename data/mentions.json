@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01 14:31:26",
+  "updated_at": "2027-01-02 14:31:13",
   "users": {
     "1821992043": {
       "name": "ice_招行谷子地",
@@ -64,14 +64,22 @@
             "招商"
           ],
           "latest": {
-            "at": 1798692107000,
-            "post_id": 422981721,
+            "at": 1798812204000,
+            "post_id": 423118070,
             "raw_name": "招商银行",
-            "quote": "$招商银行(03968)$ 这算豹子顶",
+            "quote": "$招商银行(SH600036)$  今天白天给家人做了两顿正餐，晚上写完了一篇专栏。",
             "qty": "876000股",
             "qty_locked": true
           },
           "history": [
+            {
+              "at": 1798692107000,
+              "post_id": 422981721,
+              "raw_name": "招商银行",
+              "quote": "$招商银行(03968)$ 这算豹子顶",
+              "qty": "876000股",
+              "qty_locked": true
+            },
             {
               "at": 1798604367000,
               "post_id": 422816722,
@@ -87,18 +95,10 @@
               "quote": "影响谁谁知道，反正对招行没啥影响",
               "qty": "876000股",
               "qty_locked": true
-            },
-            {
-              "at": 1798163090000,
-              "post_id": 422257610,
-              "raw_name": "招行",
-              "quote": "等招行上100了可以考虑。",
-              "qty": "876000股",
-              "qty_locked": true
             }
           ],
           "first_at": 1785578374000,
-          "mention_count": 181
+          "mention_count": 182
         },
         "宁波银行": {
           "normalized": true,
@@ -385,9 +385,25 @@
           "history": [],
           "first_at": 1798517964000,
           "mention_count": 1
+        },
+        "贵州茅台": {
+          "normalized": true,
+          "aliases_seen": [
+            "贵州茅台"
+          ],
+          "latest": {
+            "at": 1798859455000,
+            "post_id": 423134520,
+            "raw_name": "贵州茅台",
+            "quote": "贵州茅台的大股东是谁？",
+            "qty": ""
+          },
+          "history": [],
+          "first_at": 1798859455000,
+          "mention_count": 1
         }
       },
-      "processed_max_id": 423087583
+      "processed_max_id": 423134520
     },
     "6515752937": {
       "name": "紫金陈",
